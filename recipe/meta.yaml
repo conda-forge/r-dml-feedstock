@@ -3,7 +3,7 @@
 
 package:
   name: r-dml
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 34954a632562b074c674c556b410a35e7eae4a0306ee4498cad016d81f552d7c
 
 build:
-  number: 5
+  number: 6
   noarch: generic
   rpaths:
     - lib/R/lib/
